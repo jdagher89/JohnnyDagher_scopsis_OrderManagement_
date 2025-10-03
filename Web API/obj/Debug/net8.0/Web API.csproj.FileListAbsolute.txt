@@ -1,0 +1,153 @@
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\appsettings.json
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Web API.exe
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Web API.deps.json
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Web API.runtimeconfig.json
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Web API.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Web API.pdb
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Application.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Core.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Application.pdb
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Core.pdb
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.csproj.AssemblyReference.cache
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.AssemblyInfoInputs.cache
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.AssemblyInfo.cs
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.csproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\staticwebassets\msbuild.Web API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\staticwebassets\msbuild.build.Web API.props
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Web API.props
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Web API.props
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\scopedcss\bundle\Web API.styles.css
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.csproj.Up2Date
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.dll
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\refint\Web API.dll
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.pdb
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\Web API.genruntimeconfig.cache
+C:\Users\Acer\source\repos\Web API\obj\Debug\net8.0\ref\Web API.dll
+C:\Users\Acer\source\repos\Web API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\appsettings.json
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Web API.exe
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Web API.deps.json
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Web API.runtimeconfig.json
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Web API.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Web API.pdb
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Application.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Core.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Application.pdb
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\Acer\source\repos\LayersSCO\Web API\bin\Debug\net8.0\Core.pdb
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.csproj.AssemblyReference.cache
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.AssemblyInfoInputs.cache
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.AssemblyInfo.cs
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.csproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\staticwebassets\msbuild.Web API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\staticwebassets\msbuild.build.Web API.props
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Web API.props
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Web API.props
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\scopedcss\bundle\Web API.styles.css
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.csproj.Up2Date
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\refint\Web API.dll
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.pdb
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\Web API.genruntimeconfig.cache
+C:\Users\Acer\source\repos\LayersSCO\Web API\obj\Debug\net8.0\ref\Web API.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\appsettings.json
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Web API.exe
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Web API.deps.json
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Web API.runtimeconfig.json
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Web API.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Web API.pdb
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Application.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Core.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Application.pdb
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\bin\Debug\net8.0\Core.pdb
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.csproj.AssemblyReference.cache
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.AssemblyInfoInputs.cache
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.AssemblyInfo.cs
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\staticwebassets\msbuild.Web API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\staticwebassets\msbuild.build.Web API.props
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Web API.props
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Web API.props
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\scopedcss\bundle\Web API.styles.css
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.csproj.Up2Date
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\refint\Web API.dll
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.pdb
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\Web API.genruntimeconfig.cache
+C:\Users\Acer\Downloads\JohnnyDagher_SCOPSIS_CodingAssessment_\Web API\obj\Debug\net8.0\ref\Web API.dll

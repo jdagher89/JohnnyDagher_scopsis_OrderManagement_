@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\JohnnyDagher_SCOPSIS_CodingAssessment.props" />
+</Project>

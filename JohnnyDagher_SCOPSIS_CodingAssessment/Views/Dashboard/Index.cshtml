@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Welcome";
+    Layout = "_DashboardLayout";   // ✅ uses the main layout (with navbar)
+}
+
+<div class="row">
+    <!-- Main Content -->
+    <div class="col-md-9 col-lg-10 p-4">
+        <h2>Welcome, @User.Identity?.Name 👋</h2>
+        <p class="lead mt-3">
+            Use the sidebar to view or create orders.
+        </p>
+    </div>
+</div>

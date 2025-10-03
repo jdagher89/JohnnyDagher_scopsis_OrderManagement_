@@ -1,0 +1,123 @@
+﻿@using static JohnnyDagher_SCOPSIS_CodingAssessment.Models.CustomerDTO
+@using static JohnnyDagher_SCOPSIS_CodingAssessment.Models.ItemDTO
+@model JohnnyDagher_SCOPSIS_CodingAssessment.Models.CreateOrderViewModel
+@{
+    ViewData["Title"] = "Create Order";
+    Layout = "_DashboardLayout";
+
+    var items = ViewData["Items"] as List<ItemDto>;
+    var customers = ViewData["Customers"] as List<CustomerDto>;
+}
+
+<h2>Create New Order</h2>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+
+<form asp-action="Create" method="post">
+    <!-- ✅ Customer Selection -->
+    <input type="hidden" name="UserId" value="@User.FindFirst("UserId")?.Value" />
+    <div class="mb-4">
+        <label asp-for="CustomerId" class="form-label">Select Customer</label>
+        <select asp-for="CustomerId" class="form-select" required>
+            <option value="">-- Select Customer --</option>
+            @foreach (var c in customers ?? new List<CustomerDto>())
+            {
+                <option value="@c.Id">@c.Name (@c.Email)</option>
+            }
+        </select>
+        <span asp-validation-for="CustomerId" class="text-danger"></span>
+    </div>
+
+    <!-- ✅ Order Lines -->
+    <div id="order-lines">
+        @for (int i = 0; i < Model.Lines.Count; i++)
+        {
+            <div class="order-line border rounded p-3 mb-3">
+                <div class="row g-3">
+                    <div class="col-md-5">
+                        <label>Item</label>
+                        <select asp-for="Lines[@i].ItemId" class="form-select item-select" required>
+                            <option value="">-- Select Item --</option>
+                            @foreach (var item in items ?? new List<ItemDto>())
+                            {
+                                <option value="@item.Id" data-price="@item.Price">
+                                    @item.Name (@item.Sku)
+                                </option>
+                            }
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label>Quantity</label>
+                        <input asp-for="Lines[@i].Quantity" type="number" min="1" class="form-control" required />
+                    </div>
+                    <div class="col-md-3">
+                        <label>Unit Price</label>
+                        <input asp-for="Lines[@i].UnitPrice" type="number" step="0.01" min="0.01" class="form-control" required />
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+    <!-- ✅ Add Line Button -->
+    <button type="button" id="add-line" class="btn btn-secondary mb-3">+ Add Line</button>
+
+    <!-- ✅ Submit -->
+    <button type="submit" class="btn btn-primary mb-3">Submit Order</button>
+</form>
+
+    @section Scripts {
+<script>
+    const items = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(items));
+
+    document.getElementById('add-line').addEventListener('click', function () {
+        const container = document.getElementById('order-lines');
+        const index = container.children.length;
+
+        // ✅ Proper casing for properties
+        const itemOptions = items.map(i =>
+            `<option value="${i.Id}" data-price="${i.Price}">
+                         ${i.Name} (${i.Sku})
+             </option>`).join('');
+
+        const template = `
+            <div class="order-line border rounded p-3 mb-3">
+                <div class="row g-3">
+                    <div class="col-md-5">
+                        <label>Item</label>
+                        <select name="Lines[${index}].ItemId" class="form-select item-select" required>
+                            <option value="">-- Select Item --</option>
+                            ${itemOptions}
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label>Quantity</label>
+                        <input name="Lines[${index}].Quantity" type="number" min="1" class="form-control" required />
+                    </div>
+                    <div class="col-md-3">
+                        <label>Unit Price</label>
+                        <input name="Lines[${index}].UnitPrice" type="number" step="0.01" min="0.01" class="form-control unit-price" required />
+                    </div>
+                </div>
+            </div>
+        `;
+
+        container.insertAdjacentHTML('beforeend', template);
+    });
+
+    // ✅ Auto-fill Unit Price when selecting an item
+    document.addEventListener('change', function (e) {
+        if (e.target.classList.contains('item-select')) {
+            const price = e.target.selectedOptions[0]?.getAttribute('data-price');
+            if (price) {
+                const row = e.target.closest('.order-line');
+                const priceInput = row.querySelector('.unit-price');
+                priceInput.value = price; // auto-set price
+            }
+        }
+    });
+</script>
+}

@@ -1,0 +1,1188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\shared\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\shared\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\shared\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\shared\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\shared\\_dashboardlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\shared\\_dashboardlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\controllers\\errorlogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:controllers\\errorlogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\auditlogs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\auditlogs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\errorlogs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\errorlogs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\controllers\\auditlogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:controllers\\auditlogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\models\\createorderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:models\\createorderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\models\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:models\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\models\\itemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:models\\itemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\models\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:models\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\shared\\_loginlayout.cshtml||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\shared\\_loginlayout.cshtml||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|c:\\users\\acer\\downloads\\johnnydagher_scopsis_codingassessment_\\johnnydagher_scopsis_codingassessment\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC86639E-F4A4-4F19-B1B7-1E522F2FAAD7}|JohnnyDagher_SCOPSIS_CodingAssessment.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\UnitTests\\CustomerServiceTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\Middleware\\ErrorLoggingMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Application\\Services\\ErrorLogService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\ErrorLogController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Infrastructure\\Context\\AuditEntry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Infrastructure\\Context\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\UnitOfWorkRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\ErrorLogRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\ErrorLog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\CustomerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Application\\Services\\OrderService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Application\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\OrdersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\OrderLine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\OrderRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\ItemRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\Customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Application\\DTOs\\Order\\OrderDTOs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\Item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\OrderHeader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\CustomerRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\UserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IUserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\CurrentUserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\AuditLog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\ICurrentUserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Application\\DTOs\\Customer\\CustomerDTOs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\AuditController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\UnitTests\\AuthServiceTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\UnitTests\\Mocks\\FakeCurrentUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Application\\Services\\UtilsService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IUnitOfWork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IOrderRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\ItemController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Application\\Services\\CustomerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\ICustomerRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IErrorLogRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IItemRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Application\\DTOs\\User\\UserDTOs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Acer\\source\\repos\\Web API\\WeatherForecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_DashboardLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\_DashboardLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_DashboardLayout.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\_DashboardLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_DashboardLayout.cshtml",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAAD8AAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:55:20.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T19:35:56.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CustomerServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\UnitTests\\CustomerServiceTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\UnitTests\\CustomerServiceTests.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\UnitTests\\CustomerServiceTests.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\UnitTests\\CustomerServiceTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T20:15:02.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\Program.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\Program.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAE4AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T19:36:47.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ErrorLoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\Middleware\\ErrorLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\Middleware\\ErrorLoggingMiddleware.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\Middleware\\ErrorLoggingMiddleware.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\Middleware\\ErrorLoggingMiddleware.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T07:03:07.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_LoginLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginLayout.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginLayout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:40:22.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\Login.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Login.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T08:49:25.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\Register.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Register.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:46:43.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ErrorLogService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Application\\Services\\ErrorLogService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Application\\Services\\ErrorLogService.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Application\\Services\\ErrorLogService.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Application\\Services\\ErrorLogService.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAASwB8AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:55:47.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\AuditLogs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\AuditLogs\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\AuditLogs\\Index.cshtml",
+              "RelativeToolTip": "Views\\AuditLogs\\Index.cshtml",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAAABkAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T05:54:47.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorLogsController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\ErrorLogsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ErrorLogsController.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\ErrorLogsController.cs",
+              "RelativeToolTip": "Controllers\\ErrorLogsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T08:37:39.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ErrorLogController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\ErrorLogController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\Controllers\\ErrorLogController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\ErrorLogController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\Controllers\\ErrorLogController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T07:14:07.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuditEntry.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Context\\AuditEntry.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Infrastructure\\Context\\AuditEntry.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Context\\AuditEntry.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Infrastructure\\Context\\AuditEntry.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T05:43:09.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Infrastructure\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Infrastructure\\Context\\AppDbContext.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAASwFYAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:53:01.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UnitOfWorkRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\UnitOfWorkRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\UnitOfWorkRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\UnitOfWorkRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\UnitOfWorkRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:54:35.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:40:55.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ErrorLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\ErrorLogRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\ErrorLogRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\ErrorLogRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\ErrorLogRepository.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAASwBgAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:55:03.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ErrorLog.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\ErrorLog.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\ErrorLog.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\ErrorLog.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\ErrorLog.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:47:57.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\ErrorLogs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ErrorLogs\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\ErrorLogs\\Index.cshtml",
+              "RelativeToolTip": "Views\\ErrorLogs\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T08:37:03.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuditLogsController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\AuditLogsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuditLogsController.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\AuditLogsController.cs",
+              "RelativeToolTip": "Controllers\\AuditLogsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T05:48:34.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\Controllers\\CustomerController.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAmwBQAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T19:51:35.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T07:51:21.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:56:12.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADEAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:20:28.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Application\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Application\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Application\\Services\\OrderService.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Application\\Services\\OrderService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:48:14.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Application\\Services\\AuthService.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAASwDAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:44:26.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\Controllers\\OrdersController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAASwBoAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T20:14:19.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "OrderLine.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\OrderLine.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\OrderLine.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\OrderLine.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\OrderLine.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:48:05.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\OrderRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:54:21.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAAAEUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:25:05.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\ItemRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\ItemRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\ItemRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\ItemRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T19:39:55.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\Customer.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\Customer.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\Customer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:35:21.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "OrderDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Application\\DTOs\\Order\\OrderDTOs.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Application\\DTOs\\Order\\OrderDTOs.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Application\\DTOs\\Order\\OrderDTOs.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Application\\DTOs\\Order\\OrderDTOs.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:42:30.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\Item.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\Item.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\Item.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\Item.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:48:00.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "OrderHeader.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\OrderHeader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\OrderHeader.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\OrderHeader.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\OrderHeader.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:48:02.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:53:59.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Models\\UserDTO.cs",
+              "RelativeDocumentMoniker": "Models\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Models\\UserDTO.cs",
+              "RelativeToolTip": "Models\\UserDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:33:23.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T20:23:03.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T21:10:54.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T20:27:43.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CurrentUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\CurrentUserRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\CurrentUserRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Infrastructure\\Repositories\\CurrentUserRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Infrastructure\\Repositories\\CurrentUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T05:13:32.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Models\\OrderDTO.cs",
+              "RelativeDocumentMoniker": "Models\\OrderDTO.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Models\\OrderDTO.cs",
+              "RelativeToolTip": "Models\\OrderDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:23:33.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "Views\\Order\\Create.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAIwBUAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T17:24:00.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\AuditLog.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Entities\\AuditLog.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Entities\\AuditLog.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:34:04.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateOrderViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Models\\CreateOrderViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\CreateOrderViewModel.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Models\\CreateOrderViewModel.cs",
+              "RelativeToolTip": "Models\\CreateOrderViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:17:47.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ICurrentUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\ICurrentUserRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\ICurrentUserRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\ICurrentUserRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\ICurrentUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T05:11:13.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "CustomerDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Application\\DTOs\\Customer\\CustomerDTOs.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Application\\DTOs\\Customer\\CustomerDTOs.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Application\\DTOs\\Customer\\CustomerDTOs.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Application\\DTOs\\Customer\\CustomerDTOs.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:42:23.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AuditController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\AuditController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\Controllers\\AuditController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\AuditController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\Controllers\\AuditController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:33:03.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AuthServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\UnitTests\\AuthServiceTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\UnitTests\\AuthServiceTests.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\UnitTests\\AuthServiceTests.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\UnitTests\\AuthServiceTests.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABwAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T20:28:47.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T05:53:56.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "FakeCurrentUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\UnitTests\\Mocks\\FakeCurrentUserService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\UnitTests\\Mocks\\FakeCurrentUserService.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\UnitTests\\Mocks\\FakeCurrentUserService.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\UnitTests\\Mocks\\FakeCurrentUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:00:48.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T17:19:35.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "UtilsService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Application\\Services\\UtilsService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Application\\Services\\UtilsService.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Application\\Services\\UtilsService.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Application\\Services\\UtilsService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:49:23.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:36:54.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:36:50.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Models\\ItemDTO.cs",
+              "RelativeDocumentMoniker": "Models\\ItemDTO.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Models\\ItemDTO.cs",
+              "RelativeToolTip": "Models\\ItemDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:27:17.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Views\\Order\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T09:42:34.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ItemController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\ItemController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\Controllers\\ItemController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\Controllers\\ItemController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\Controllers\\ItemController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T19:57:18.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T07:55:21.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CustomerDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Models\\CustomerDTO.cs",
+              "RelativeDocumentMoniker": "Models\\CustomerDTO.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Models\\CustomerDTO.cs",
+              "RelativeToolTip": "Models\\CustomerDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T07:53:28.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Application\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Application\\Services\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Application\\Services\\CustomerService.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Application\\Services\\CustomerService.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAUwDUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T20:57:22.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAABwAAAAAAAAAAABBwDQAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T07:45:40.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:51:25.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_LoginLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginLayout.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginLayout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:39:24.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:32:45.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:34:55.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T07:46:07.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\JohnnyDagher_SCOPSIS_CodingAssessment_\\JohnnyDagher_SCOPSIS_CodingAssessment\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T07:46:09.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IErrorLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IErrorLogRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\IErrorLogRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IErrorLogRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\IErrorLogRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAABSAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:56:46.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IItemRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\IItemRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Core\\Domain\\Interfaces\\IItemRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Core\\Domain\\Interfaces\\IItemRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:36:41.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "UserDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Application\\DTOs\\User\\UserDTOs.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Application\\DTOs\\User\\UserDTOs.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Application\\DTOs\\User\\UserDTOs.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Application\\DTOs\\User\\UserDTOs.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T20:26:16.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T19:50:42.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\appsettings.json",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T19:50:37.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Web API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Web API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Web API\\WeatherForecast.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Web API\\WeatherForecast.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:58:35.425Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

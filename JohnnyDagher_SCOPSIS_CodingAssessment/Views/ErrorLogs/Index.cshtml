@@ -1,0 +1,58 @@
+﻿@model List<Core.Domain.Entities.ErrorLog>
+@{
+    ViewData["Title"] = "Error Logs";
+    Layout = "_DashboardLayout";
+}
+
+<h2 class="mb-4">Error Logs</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        No error logs found.
+    </div>
+
+    <form asp-action="GenerateTestError" method="post" class="mb-3">
+        <button type="submit" class="btn btn-danger">
+            <i class="bi bi-bug"></i> Generate Test Error
+        </button>
+    </form>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th>Timestamp (UTC)</th>
+                    <th>Path</th>
+                    <th>Message</th>
+                    <th>Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var log in Model)
+                {
+                    <tr>
+                        <td>@log.CreatedUtc.ToString("yyyy-MM-dd HH:mm:ss")</td>
+                        <td>@log.Path</td>
+                        <td>@log.Message</td>
+                        <td>
+                            @if (!string.IsNullOrWhiteSpace(log.Details))
+                            {
+                                <details>
+                                    <summary>View</summary>
+                                    <pre class="small text-muted">@log.Details</pre>
+                                </details>
+                            }
+                            else
+                            {
+                                <span class="text-muted">—</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
